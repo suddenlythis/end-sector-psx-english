@@ -1,0 +1,12 @@
+End Sector (PlayStation) - English translation v1.0 - SHA-1 checksums
+
+The release download
+9c3d523d839a10a4c3fa98c5920b9dec25017d12  EndSector-EN-v1.0.zip
+
+Files inside the zip
+dbd70f9400fe092ef7a536a866c0e8b30e614878  EndSector-EN-v1.0.xdelta
+9f3c00ffbdb08d1f9e24a0cae42852d4253314af  End Sector (English).cue
+
+Your disc image
+991569642160290e4b1c4d67e851e1b33a3dd88c  before patching: End Sector (Japan).bin  (684,932,976 bytes)
+dcce276b6dfb780e18ebbf0ef4998ef9c752934a  after patching with EndSector-EN-v1.0.xdelta  (689,244,192 bytes)
